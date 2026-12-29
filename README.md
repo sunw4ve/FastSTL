@@ -15,3 +15,5 @@ Goals: to learn modern c++, cache-aware programming, computer architecture, gben
 - [ ] shared_ptr
 
 ## Stretch Goals: TBD
+- [ ] C++ 23
+- [ ] spsc_queue
